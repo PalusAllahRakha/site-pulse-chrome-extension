@@ -1,0 +1,17 @@
+{
+  "extName": {
+    "message": "SEO Detector - SitePulse"
+  },
+  "extDescription": {
+    "message": "Comprende tu pagina. Mejora tu SEO. Analisis SEO local y privado para la pestana activa."
+  },
+  "actionTitle": {
+    "message": "SEO Detector - SitePulse"
+  },
+  "openSidePanel": {
+    "message": "Abrir panel lateral"
+  },
+  "analyzePage": {
+    "message": "Analizar pagina"
+  }
+}

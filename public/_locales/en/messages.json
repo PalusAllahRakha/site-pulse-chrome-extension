@@ -1,0 +1,17 @@
+{
+  "extName": {
+    "message": "SEO Detector - SitePulse"
+  },
+  "extDescription": {
+    "message": "Understand your page. Improve your SEO. Local, privacy-first SEO analysis for the active tab."
+  },
+  "actionTitle": {
+    "message": "SEO Detector - SitePulse"
+  },
+  "openSidePanel": {
+    "message": "Open side panel"
+  },
+  "analyzePage": {
+    "message": "Analyze page"
+  }
+}

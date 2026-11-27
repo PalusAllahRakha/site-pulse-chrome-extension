@@ -1,0 +1,4 @@
+{
+  "code": "123124",
+  "_comment": "Fallback only — prefer VITE_SITEPULSE_PREMIUM_OTP in .env"
+}
